@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OpsForge
 **Learn. Build. Deploy. Repeat.**
 
@@ -66,3 +67,7 @@ The learning journey is organized around the four phases in the supplied *Master
 4. **Projects and career readiness:** cloud deployments, container projects, serverless workflows, infrastructure automation, monitoring alerts, interview practice and communication skills.
 
 The website expands the syllabus into lessons, examples and guided practice. Always verify current cloud-service behaviour and pricing in official documentation before running infrastructure.
+=======
+# OPSForge
+A practical DevOps and Cloud Architecture learning platform.
+>>>>>>> 5da27c4a4562bc3edabe28a30e6a5e765110bd64
